@@ -1,0 +1,9 @@
+.vs/
+.bin/
+.obj/
+.Debug/
+.Release/
+.x64/
+*.user/
+*.suo
+*.user
